@@ -160,11 +160,12 @@ This result was obtained using an earlier 1,048 CPR setting. It represents encod
 ## Project Demonstration
 
 
-https://github.com/user-attachments/assets/02db4bc0-09a9-49e3-bee4-a42ecf4de91c
+https://github.com/user-attachments/assets/ac5f4d0e-a4c5-481b-90b0-4559d25b360f
 
 
 
-https://github.com/user-attachments/assets/5f5dd5bc-8135-4713-b09d-337864da2d37
+https://github.com/user-attachments/assets/59a3ecb1-079d-4bf5-988e-5c51e071056c
+
 
 
 
