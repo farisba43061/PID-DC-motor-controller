@@ -159,7 +159,14 @@ This result was obtained using an earlier 1,048 CPR setting. It represents encod
 
 ## Project Demonstration
 
-🎥 **[Watch the Project Video](VIDEO_URL_HERE)**
+
+https://github.com/user-attachments/assets/02db4bc0-09a9-49e3-bee4-a42ecf4de91c
+
+
+
+https://github.com/user-attachments/assets/5f5dd5bc-8135-4713-b09d-337864da2d37
+
+
 
 *Replace VIDEO_URL_HERE with the demonstration video link.*
 
